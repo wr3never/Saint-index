@@ -1,0 +1,1 @@
+import {collect} from '../lib/news'; import Feed from './feed'; export const revalidate=900; export default async function Page(){const data=await collect();return <Feed data={data}/>}
