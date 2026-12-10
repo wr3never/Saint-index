@@ -1,0 +1,1 @@
+import {unstable_cache} from 'next/cache'; import {collect} from '../../../lib/news'; export const dynamic='force-dynamic'; const cached=unstable_cache(collect,['saint-news-v2'],{revalidate:60}); export async function GET(){return Response.json(await cached(),{headers:{'Cache-Control':'no-store'}});}
