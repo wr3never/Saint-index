@@ -1,1 +1,1 @@
-import {collect} from '../lib/news'; import Feed from './feed'; export const revalidate=900; export default async function Page(){const data=await collect();return <Feed data={data}/>}
+import Feed from './feed'; export default function Page(){return <Feed data={{articles:[],updated:new Date().toISOString(),available:0,total:16}}/>}
