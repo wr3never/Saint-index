@@ -1,0 +1,1 @@
+import './style.css'; export const metadata={title:'Saint Index',description:'The world. Distilled.'}; export default function Layout({children}){return <html lang="en"><body>{children}</body></html>}
